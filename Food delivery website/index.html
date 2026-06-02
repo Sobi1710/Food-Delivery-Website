@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Ordering Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <h1>🍔 FoodExpress</h1>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Cart</a></li>
+            <li><a href="#">Orders</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h2>Delicious Food Delivered Fast</h2>
+
+            <p>
+                Order your favorite meals online with easy cart,
+                checkout, and live order tracking features.
+            </p>
+
+            <button onclick="showWelcome()">
+                Order Now
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Food Menu -->
+
+    <section class="menu">
+
+        <h2>Popular Foods</h2>
+
+        <div class="food-container">
+
+            <!-- Food Card 1 -->
+
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200">
+
+                <h3>Cheese Pizza</h3>
+
+                <p>₹299</p>
+
+                <button onclick="addToCart('Cheese Pizza',299)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Food Card 2 -->
+
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1200">
+
+                <h3>Burger</h3>
+
+                <p>₹199</p>
+
+                <button onclick="addToCart('Burger',199)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+            <!-- Food Card 3 -->
+
+            <div class="food-card">
+
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200">
+
+                <h3>Healthy Salad</h3>
+
+                <p>₹149</p>
+
+                <button onclick="addToCart('Healthy Salad',149)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Cart Section -->
+
+    <section class="cart-section">
+
+        <h2>🛒 Your Cart</h2>
+
+        <ul id="cartItems"></ul>
+
+        <h3 id="total">Total: ₹0</h3>
+
+        <button class="checkout-btn" onclick="placeOrder()">
+            Checkout
+        </button>
+
+    </section>
+
+    <!-- Order Status -->
+
+    <section class="status-section">
+
+        <h2>📦 Live Order Status</h2>
+
+        <div class="status-box">
+
+            <div class="step active">
+                ✅ Order Confirmed
+            </div>
+
+            <div class="step">
+                👨‍🍳 Preparing Food
+            </div>
+
+            <div class="step">
+                🚴 Out for Delivery
+            </div>
+
+            <div class="step">
+                🎉 Delivered
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>© 2026 FoodExpress | Online Food Delivery</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
